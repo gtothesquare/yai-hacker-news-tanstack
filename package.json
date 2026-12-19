@@ -2,7 +2,7 @@
   "name": "yai-hacker-news-tanstack",
   "version": "1.0.0",
   "description": "yet another anther hacker news clone, this time tan stack",
-  "packageManager": "pnpm@12.15.0",
+  "packageManager": "pnpm@12.30.1",
   "scripts": {
     "dev": "vite dev",
     "build": "vite build && tsc --noEmit",
@@ -25,39 +25,39 @@
   "author": "",
   "license": "ISC",
   "dependencies": {
-    "@tanstack/react-router": "1.170.46",
-    "@tanstack/react-router-devtools": "1.167.2",
-    "@tanstack/react-start": "1.169.4",
-    "autoprefixer": "10.6.1",
-    "dotenv": "18.0.9",
+    "@tanstack/react-router": "1.171.0",
+    "@tanstack/react-router-devtools": "1.167.5",
+    "@tanstack/react-start": "1.170.1",
+    "autoprefixer": "10.7.1",
+    "dotenv": "18.0.10",
     "drizzle-orm": "0.45.4",
-    "inngest": "4.26.0",
-    "nitro": "3.0.260903-beta",
-    "postcss": "8.5.31",
-    "postgres": "3.4.9",
+    "inngest": "4.28.0",
+    "nitro": "3.0.261211-rc",
+    "postcss": "8.5.35",
+    "postgres": "4.3.0",
     "react": "19.3.1",
     "react-dom": "19.3.1",
-    "tailwind-merge": "3.7.0",
-    "tailwindcss": "4.3.3",
-    "timeago.js": "4.0.2",
+    "tailwind-merge": "3.7.3",
+    "tailwindcss": "4.3.5",
+    "timeago.js": "4.3.1",
     "zod": "4.6.7"
   },
   "devDependencies": {
     "@tailwindcss/forms": "0.5.11",
-    "@tailwindcss/vite": "4.3.3",
-    "@types/node": "26.6.5",
-    "@types/react": "19.3.0",
+    "@tailwindcss/vite": "4.3.5",
+    "@types/node": "26.6.12",
+    "@types/react": "19.3.4",
     "@types/react-dom": "19.3.0",
-    "@vitejs/plugin-react": "6.1.2",
+    "@vitejs/plugin-react": "6.3.1",
     "drizzle-kit": "0.31.11",
     "husky": "9.1.7",
-    "lint-staged": "17.6.0",
-    "oxfmt": "0.74.0",
-    "oxlint": "1.89.0",
+    "lint-staged": "17.7.0",
+    "oxfmt": "0.83.0",
+    "oxlint": "1.98.0",
     "tsc-files": "1.1.4",
-    "tsx": "4.23.15",
-    "typescript": "7.0.2",
-    "vite": "8.3.5"
+    "tsx": "4.23.16",
+    "typescript": "7.1.2",
+    "vite": "8.4.4"
   },
   "lint-staged": {
     "*.{ts,tsx,js,jsx,mjs,cjs}": [
@@ -70,6 +70,6 @@
     ]
   },
   "engines": {
-    "node": ">=26.12.1"
+    "node": ">=26.15.1"
   }
 }
